@@ -5,8 +5,6 @@ tags: [11ty, buildawesome, micro, starter]
 
 <h1>4-in-➀ Examples</h1>
 
-![](https://trendshift.io/api/badge/trendshift/repositories/78216/daily?language=Nunjucks)
-
 <!-- to copy-paste w/o formatting use any plain text input field, i.e. browser address bar -->
 
 Example starters showcasing [Build Awesome ➀ne](//buildawesome.one/) kit for:
@@ -22,6 +20,8 @@ Example starters showcasing [Build Awesome ➀ne](//buildawesome.one/) kit for:
 <!--{.striped .borderless}-->
 
 </figure>
+
+![](https://trendshift.io/api/badge/trendshift/repositories/78216/daily?language=Nunjucks)
 
 ---
 
