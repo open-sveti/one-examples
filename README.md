@@ -9,7 +9,7 @@ tags: [11ty, buildawesome, micro, starter]
 
 <!-- to copy-paste w/o formatting use any plain text input field, i.e. browser address bar -->
 
-4-in-1 examples (starters) showcasing [Build Awesome ➀ne](//buildawesome.one/) kit for:
+Example starters showcasing [Build Awesome ➀ne](//buildawesome.one/) kit for:
 
 <figure><!-- <img src> breaks shields w/ emojis on GitHub, but ![]() works (urlencoding?) -->
 
