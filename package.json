@@ -27,7 +27,7 @@
   "site": {
     "base": "https://examples.buildawesome.one/",
     "footer": "Powered by <object data='https://buildawesome.one/gh.svg' class='dark-auto'></object>",
-    "title": "11ty / Build Awesome One¹ Examples"
+    "title": "11ty / Build Awesome ➀ne Examples"
   },
   "---": "---"
 }
