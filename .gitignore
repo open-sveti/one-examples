@@ -3,6 +3,3 @@ _site/
 .env
 node_modules/
 tailwind/_public/styles.css
-
-# Ignore in root (metadata-only)
-/package-lock.json
