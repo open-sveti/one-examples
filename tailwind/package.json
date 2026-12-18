@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "precli": "[ -t 1 ] && clear || true",
-    "cli": "BA_OPTIONS=--config=../node_modules/@sveti/one-config/buildawesome.config.js TW_OPTIONS='--input styles.css --output _public/styles.css' npm -C .cli/ run",
+    "cli": "BA_OPTIONS=--config=../node_modules/@sveti/one-config/buildawesome.config.js TW_OPTIONS='--input styles.css --output _public/styles.css' npm -C .one-cli/ run",
     "start": "npm run cli -- start+tw",
     "stage": "npm run cli -- stage+tw",
     "build": "npm run cli -- build+tw"
