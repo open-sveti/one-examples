@@ -8,7 +8,7 @@
     "tailwind/"
   ],
   "dependencies": {
-    "@awesome.me/buildawesome": "^4.0.0-alpha.12",
+    "@awesome.me/buildawesome": "^4.0.0-alpha.13",
     "@sveti/one-config": "^1.5.5"
   },
   "--- DEV ONLY": "Z-A",
