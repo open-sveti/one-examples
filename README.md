@@ -3,11 +3,11 @@ permalink: /
 tags: [11ty, buildawesome, micro, starter]
 ---
 
-<h1>4-in-➀ Examples</h1>
+<h1>4-in-⓵ Examples</h1>
 
 <!-- to copy-paste w/o formatting use any plain text input field, i.e. browser address bar -->
 
-Example starters showcasing [Build Awesome ➀ne](//buildawesome.one/) kit for:
+Example starters showcasing [Build Awesome ⓵ne](//buildawesome.one/) kit for:
 
 <figure><!-- <img src> breaks shields w/ emojis on GitHub, but ![]() works (urlencoding?) -->
 
